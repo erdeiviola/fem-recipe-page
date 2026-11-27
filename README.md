@@ -12,7 +12,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
   - [Built with](#built-with)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+
 
 ## Overview
 
@@ -22,8 +22,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/erdeiviola/fem-recipe-page.git](https://github.com/erdeiviola/fem-recipe-page.git)
+- Live Site URL: [https://erdeiviola.github.io/fem-recipe-page/](https://erdeiviola.github.io/fem-recipe-page/)
 
 ## My process
 
