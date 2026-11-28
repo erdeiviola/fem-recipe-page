@@ -30,9 +30,13 @@ header img{
 }
 
 
+main{
+    margin: 40px;
+}
+
 
 .title{
-    padding: 40px 40px 32px;
+    padding: 40px 0px 32px;
     font-family:'Young Serif', serif;
     font-size: 36px;
     font-weight:400;
@@ -42,7 +46,7 @@ header img{
 }
 
 .description{
-    padding:  0 40px;
+    
     font-family: 'Outfit', sans-serif;
     font-size:16px;
     line-height:150%;
@@ -51,9 +55,7 @@ header img{
 }
 
 
-main{
-    margin: 32px;
-}
+
 
 
 .prep-section{
@@ -89,7 +91,7 @@ main{
     font-weight: 600;
 }
 
-h3{
+h2{
      color:#7A284E;
     font-family: 'Young Serif', serif;
     font-size:28px;
@@ -184,7 +186,7 @@ tr:last-of-type td{
         padding: 0 0 ;
     }
     main{
-    margin:40px;
+    margin:0 40px;
     
   }
     
@@ -192,11 +194,18 @@ tr:last-of-type td{
 }
 
 @media screen and (min-width : 768px) {
+
+  header{
+    margin: 0px;
+  }
+
   header img{
-    padding:40px;
+    margin: 40px 0 -40px;
+    padding:0 40px;
   }    
   .title{
-    padding: 0 40px 24px;
+    margin: 0 0 ;
+    
   }
 
 }
