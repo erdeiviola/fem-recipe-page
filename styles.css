@@ -145,8 +145,13 @@ h2{
     
 }
 
+caption{
+    margin:0;
+    text-align: left;
+}
+
 .table-description{
-    padding: 24px 0;
+    padding: 0 0 32px;
     color:#5F564D;
     font-family: 'Outfit', sans-serif;
     font-size: 16px;
